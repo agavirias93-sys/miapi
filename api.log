@@ -1,0 +1,30 @@
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 504-583-235
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 11:59:09] "GET /v1/users HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 11:59:11] "GET /v1/users HTTP/1.1" 200 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 504-583-235
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:00:12] "GET /v1/users HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:00:14] "GET /v1/users HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 504-583-235
+INFO:__main__:Operation OK Metodo GET Users ejecutado correctamente
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:06:02] "GET /v1/users HTTP/1.1" 200 -
+INFO:__main__:Operation OK Metodo GET Users ejecutado correctamente
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:06:03] "GET /v1/users HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
